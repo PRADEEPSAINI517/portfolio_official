@@ -1,294 +1,368 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cookie&display=swap" rel="stylesheet">
-<style>
-body .container-fluid h5{
-
-  font-family:'Cookie', cursive;font-size: 37px;
-}
-</style>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-    <script src="https://kit.fontawesome.com/951367a71d.js" crossorigin="anonymous"></script>
-      <!--fontawesome-->
-       <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" 
-        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
-
-          <link rel="stylesheet" href="style.css">
-
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-
-    <title>Pradeep Saini</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pradeep Saini | Java Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Pradeep Saini — Full Stack Java Developer at Accenture. Previously TCS and Tech Mahindra. Building modern, reliable web applications."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  
-  
   <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <div class="page-grid" aria-hidden="true"></div>
 
-<header class="header">
-  <div class="header-inner">
-    <div class="container-fluid px-lg-5">
-      <nav class="navbar navbar-expand-lg my-navbar">
-  <div class "logo"><h5 style ="color: white;">Pradeep Saini</h5></div>
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"><i class="fas fa-bars" style="margin:5px 0px 0px 0px;"></i></span>
-  </button>
+    <header class="site-header" id="top">
+      <nav class="nav wrap">
+        <a class="logo" href="#top">Pradeep saini<span></span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="active" href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <div class="collapse navbar-collapse" id="navbarSupportedContent">
-    <ul class="navbar-nav m-auto">
-      <li class="nav-item active">
-        <a class="nav-link" href="#">HOME<span class="sr-only">(current)</span></a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#about">ABOUT</a>
-      </li>
-        <li class="nav-item">
-        <a class="nav-link" href="#skills_div">SKILLS</a>
-      </li>
-      
-      <li class="nav-item">
-        <a class="nav-link" href="#experience">WORK</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#contactDett">CONTACT</a>
-      </li>
-    </ul>
-    
-  </div>
-</nav>
-
-    </div>
-  </div>
-
-
-</header>
-
-<section class="content-banner">
-
-  <div class="container">
-<div class="row d-flex justify-content-center">
-  <div class="col-md-12">
-    
-</div>
-</div>
-</div>
-</section>
- <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-    
-  <script src="https://code.jquery.com/jquery-3.5.1.js" ></script>
-  <script type="text/javascript">
-    $(function(){
-      var navbar = $('.header-inner');
-      $(window).scroll(function(){
-        if($(window).scrollTop() <=40){
-          navbar.removeClass('navbar-scroll');
-        }else{
-          navbar.addClass('navbar-scroll');
-        }
-      });
-    });
-  </script>
- <!-----end navbar-->
- <!--------------about -->
-<div id="about">
-<div class="container">
-  <div class ="row">
-        <div class ="about-col-1">
-        <img src ="img/abot1.png">
+    <main>
+      <section class="hero wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for impactful engineering work</p>
+          <h1>Hi, I’m Pradeep</h1>
+          <h2 class="role">
+            <span id="typed-role">Java Full Stack Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="lead">
+            Senior Java Backend Engineer | Java (8/11/17/21) | SpringBoot | Microservices | Apache Kafka | AWS | SQL | Redis | Hibernate | JPA — currently at Accenture.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-pill" href="img/PRADEEP SAINI.pdf" download>
+              Download Resume
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 4v12m0 0 4-4m-4 4-4-4M5 19h14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <div class="socials">
+              <a
+                href="https://www.linkedin.com/in/pradeep-saini-83a08a127/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+              >
+                in
+              </a>
+              <a
+                href="https://www.youtube.com/channel/UCfgxnF7jL4E0yPyZeHFDHOg"
+                target="_blank"
+                rel="noopener"
+                aria-label="YouTube"
+              >
+                ▶
+              </a>
+              <a href="mailto:sainitechnical7@gmail.com" aria-label="Email">@</a>
+            </div>
+          </div>
         </div>
-        <div class="about-col-2">
-        <h1 class="aboutFont">About Me </h1>
-        <p>Hi I am Pradeep Saini, a 23 year old Full Stack Java developer, i am small YouTuber, living in Noida, India.&nbsp;&nbsp;
-        
-         I am a Computer Science Engineer, currently working with amazing team at Tech Mahindra.</p>
-        </div>
-       </div>
 
-      </div>  
-    </div>
-   </div>
-   
-     <!-----------endabout----->
-   <!-----start skilladd-->
-   <div id ="skills_div">
-    <div class="skills_head">
-        <h2>My <span><b>Skills</b></span></h2>
-        
-    </div>
+        <div class="hero-visual">
+          <div class="portrait-ring">
+            <img src="img/abot1.png" alt="Portrait of Pradeep Saini — Java & Spring Boot Developer" />
+          </div>
+        </div>
+      </section>
 
-    <div class="skills_start">
-        <div class="skill_header">
-            <div class="content">
-                <p>HTML</p>
-                <P>90%</P>
-            </div>
-            <div class="bar">
-                <span class="html"></span>
-            </div>
+      <section class="stats wrap" aria-label="Career snapshot">
+        <article>
+          <strong>5+</strong>
+          <span>Years building software</span>
+        </article>
+        <article>
+          <strong>3</strong>
+          <span>Enterprise teams</span>
+        </article>
+        <article>
+          <strong>Accenture</strong>
+          <span>Current role · since Oct 2026</span>
+        </article>
+        <article>
+          <strong>Java</strong>
+          <span>Core stack · Java Spring Boot· SQL, AWS</span>
+        </article>
+      </section>
+
+      <section class="section wrap" id="about">
+        <div class="section-head">
+          <p class="kicker">About</p>
+          <h2>Engineer first. Delivery always.</h2>
         </div>
-        <div class="skill_header">
-            <div class="content">
-                <p>CSS</p>
-                <P>85%</P>
-            </div>
-            <div class="bar">
-                <span class="css"></span>
-            </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              I’m Pradeep Saini, a Full Stack Java developer based in Noida, India.
+              I design and ship production systems — from clean APIs and database
+              models to responsive interfaces that feel considered, not just complete.
+            </p>
+            <p>
+              I currently work at <strong>Accenture</strong>. Before that I spent two
+              years at <strong>Tata Consultancy Services (Aug 2024 – Sep 2026)</strong>
+              after starting my career at Tech Mahindra. I also create technical
+              content on YouTube.
+            </p>
+            <ul class="about-tags">
+              <li>Computer Science Engineer</li>
+              <li>Noida, India</li>
+              <li>Full Stack Java</li>
+            </ul>
+          </div>
+          <aside class="about-panel">
+            <h3>Now</h3>
+            <p>Full Stack Developer · Accenture</p>
+            <h3>Previously</h3>
+            <p>Software Engineer · TCS</p>
+            <h3>Focus</h3>
+            <p>Java, Spring Boot, Microservices, SQL</p>
+          </aside>
         </div>
-        <div class="skill_header">
-            <div class="content">
-                <p>Java Script</p>
-                <P>65%</P>
-            </div>
-            <div class="bar">
-                <span class="javaSc"></span>
-            </div>
-          </div>
-          <div class="skill_header">
-              <div class="content">
-                  <p>Core Java</p>
-                  <P>90%</P>
-              </div>
-              <div class="bar">
-                  <span class="java"></span>
-              </div>
-          </div>
-          <div class="skill_header">
-              <div class="content">
-                  <p>Advance Java</p>
-                  <P>80%</P>
-              </div>
-              <div class="bar">
-                  <span class="adjava"></span>
-              </div>
-          </div>
-          <div class="skill_header">
-              <div class="content">
-                  <p>ORACLE 10g</p>
-                  <P>70%</P>
-              </div>
-              <div class="bar">
-                  <span class="db"></span>
-              </div>
-          </div>
-          <div class="skill_header">
-              <div class="content">
-                  <p>Bootstrap</p>
-                  <P>65%</P>
-              </div>
-              <div class="bar">
-                  <span class="strap"></span>
-              </div>
-          </div>
-          <div class="skill_header">
-              <div class="content">
-                  <p>Cloud Computing</p>
-                  <P>50%</P>
-              </div>
-              <div class="bar">
-                  <span class="cloud"></span>
-              </div>
-          </div>
-      </div>
-  </div>
-  <!-------end of skill add-->
-  <!-----start header-->
-  <div class="border">
-  <div id="experience">
-    <h2>My <span><b>Experience</b></span></h2>
-  </div>
-</div>
-<!---header end experi-->
-<!---start experience-->
-<section id="timeline-section">
-	<div class="timeline-items">
-		<div class="timeline-item">
-			<div class="timeline-dot"></div>
-			<div class="timeline-date">2019</div>
-			<div class="timeline-content">
-				<h3>Java Training (Ducat Noida)</h3>
-				<p>I did completed Java training at Ducat noida, India mainly &nbsp;&nbsp;&nbsp;&nbsp;focus on Java OOPS and Advance java implementation, i &nbsp;&nbsp;&nbsp;have made project "Intranet Mail System" and "Chatting application" used technologies java applet, servlet, jsp, JavaScript, Java socket, Oracle 12g.  </p>
-			</div>
-		</div>
-		<div class="timeline-item">
-			<div class="timeline-dot"></div>
-			<div class="timeline-date">2021</div>
-			<div class="timeline-content">
-				<h3>Junior Software Engineer (Tech Mahindra)</h3>
-				<p>Dedicated and hardworking Java developer with 3 Years of experience in developing , designing and delivery and java technologies. Proficient in using a wide variety of tools and developing high-quaility applicatiions and software to boost organisational productvity and efficiency.</p>
-			</div>
-		</div>
-		<div class="timeline-item">
-			<div class="timeline-dot"></div>
-			<div class="timeline-date">2024</div>
-			<div class="timeline-content">
-				<h3>Present</h3>
-				<p>Working here !! </p>
-			</div>
-		
-		
-	</div>
-</section>
-<!--  ebnd experience-->
-<div class ="main">
-<div id="contactDett">
-    <div class="contaiinerhead">
-        <div class="row">
-            <div class="contactleft">
-                <h1 class ="sub-title">&nbsp;&nbsp;&nbsp;&nbsp;Contact Me</h1>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;<i class="fas fa-paper-plane"></i>&nbsp;&nbsp;&nbsp;&nbsp;sainitechnical7@gmail.com</p>
-                <p>&nbsp;&nbsp;&nbsp;&nbsp;<i class="fas fa-phone-square-alt"></i>&nbsp;&nbsp;&nbsp; +91-9616944497</p>
-                <div class="socialimage">
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=""><i class="fa-brands fa-twitter"></i></a>
-                    <a href="https://www.linkedin.com/in/pradeep-saini-83a08a127/"><i class="fa fa-linkedin"></i></a>
-                    <a href="https://www.youtube.com/channel/UCfgxnF7jL4E0yPyZeHFDHOg"><i class="fa-brands fa-youtube"></i></a>
-                </div>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="images/PRADEEP SAINI.pdf" download class="btn">Download CV</a>
-            </div>
-            <div class="contactright">
-            <form name="submit-to-google-sheet">
-                <input type ="text" name="Name" placeholder="Insert your name !!" required>
-                <input type="email" name="Email" placeholder="Insert your E-mail !!" required>
-                <textarea name="Message"  rows="7" placeholder="Insert your Message !!"></textarea>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<button type="submit" class ="btn">Submit</button>
-           </form>
-           <span id ="msg"></span>
+      </section>
+
+      <section class="section wrap" id="skills">
+        <div class="section-head">
+          <p class="kicker">Skills</p>
+          <h2>Tools I use to ship</h2>
         </div>
-    </div>
-</div>
-</div>
-<div class="copyright">
-    <p>No <i class="fa-regular fa-copyright"></i> copyright issues Pradeep Saini made with <i class="fa-solid fa-heart"></i> this portfolio.
-</div>
-<script>
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbw4mkZbritEAQHa9kmhsa1lw_6DspBTcIy6eLNeToKvHINsada8KUF71kf4rLIHV02VVQ/exec'
-    const form = document.forms['submit-to-google-sheet']
-    const msg = document.getElementById("msg")
-  
-    form.addEventListener('submit', e => {
-      e.preventDefault()
-      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-        .then(response => {
-            msg.innerHTML = "Thank You, I will contact you shortly !! "
-            setTimeout(function(){
-                msg.innerHTML=""
-            },5000) 
-            form .reset()
-        })
-        .catch(error => console.error('Error!', error.message))
-    })
-  </script>
+        <div class="skills-bento">
+          <article class="skill-card span-2">
+            <div class="skill-top">
+              <span class="skill-index">01</span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Core Java (8/11/17/21)</li>
+              <li>Multithreading</li>
+              <li>Collections</li>
+              <li>Streams</li>
+              <li>Executor Framework</li>
+              <li>Data Structures</li>
+            </ul>
+          </article>
+
+          <article class="skill-card span-2">
+            <div class="skill-top">
+              <span class="skill-index">02</span>
+              <h3>Backend &amp; Frameworks</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Spring Boot</li>
+              <li>Spring MVC</li>
+              <li>Spring Data JPA</li>
+              <li>Spring Security</li>
+              <li>Hibernate</li>
+              <li>REST API Design</li>
+              <li>Microservices Architecture</li>
+              <li>Apache Kafka</li>
+              <li>Swagger / OpenAPI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-index">03</span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Oracle 10g</li>
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-index">04</span>
+              <h3>Monitoring &amp; Observability</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Grafana</li>
+              <li>Splunk</li>
+            </ul>
+          </article>
+
+          <article class="skill-card span-2">
+            <div class="skill-top">
+              <span class="skill-index">05</span>
+              <h3>Cloud &amp; DevOps</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>AWS (S3, EC2, AWS Lambda)</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>CI/CD</li>
+              <li>Jenkins</li>
+              <li>Maven</li>
+              <li>Gradle</li>
+            </ul>
+          </article>
+
+          <article class="skill-card span-2">
+            <div class="skill-top">
+              <span class="skill-index">06</span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Git</li>
+              <li>Bitbucket</li>
+              <li>Jira</li>
+              <li>SonarQube</li>
+              <li>IntelliJ IDEA</li>
+              <li>Postman</li>
+              <li>PuTTY</li>
+              <li>WinSCP</li>
+              <li>HCL Client</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-index">07</span>
+              <h3>Testing</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>JUnit</li>
+              <li>Mockito</li>
+              <li>Integration Testing</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-index">08</span>
+              <h3>Methodology</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Agile / Scrum</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" id="experience">
+        <div class="section-head">
+          <p class="kicker">Experience</p>
+          <h2>Where I’ve built</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item current">
+            <div class="when">Oct 2026 — Present</div>
+            <div class="card">
+              <p class="badge">Current</p>
+              <h3>Full Stack Developer · Accenture</h3>
+              <p>
+                Building and delivering enterprise Java applications with a focus
+                on clean architecture, reliable APIs, and production-ready UI.
+                Collaborating across teams to ship features that hold up in real
+                client environments.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="when">Aug 2024 — Sep 2026</div>
+            <div class="card">
+              <h3>Software Engineer · Tata Consultancy Services</h3>
+              <p>
+                Designed, developed, and supported Java-based solutions for
+                enterprise delivery. Worked end-to-end on features spanning
+                backend services, Oracle data layers, and responsive frontends —
+                with an emphasis on quality, timelines, and maintainable code.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="when">2021 — 2024</div>
+            <div class="card">
+              <h3>Junior Software Engineer · Tech Mahindra</h3>
+              <p>
+                Dedicated Java developer with experience in designing, developing,
+                and delivering applications. Used a wide set of tools to ship
+                high-quality software that improved team productivity and product
+                reliability.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="when">2019</div>
+            <div class="card">
+              <h3>Java Training · Ducat Noida</h3>
+              <p>
+                Completed Java training focused on OOP and Advanced Java.
+                Built Intranet Mail System and a chatting application using
+                applet, servlet, JSP, JavaScript, Java sockets, and Oracle 12g.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section wrap" id="contact">
+        <div class="section-head">
+          <p class="kicker">Contact</p>
+          <h2>Let’s build something solid</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>Open to conversations about roles, products, and collaboration.</p>
+            <a class="contact-line" href="mailto:sainitechnical7@gmail.com">
+              pradeepsaini517@gmail.com
+            </a>
+            <a class="contact-line" href="tel:+919616944497">+91 96169 44497</a>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/pradeep-saini-83a08a127/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.youtube.com/channel/UCfgxnF7jL4E0yPyZeHFDHOg" target="_blank" rel="noopener">YouTube</a>
+              <a href="img/PRADEEP SAINI.pdf" download>Resume</a>
+            </div>
+          </div>
+          <form class="contact-form" name="submit-to-google-sheet">
+            <label>
+              Name
+              <input type="text" name="Name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="Email" placeholder="you@email.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="Message" rows="6" placeholder="Tell me about the work"></textarea>
+            </label>
+            <button class="btn-pill" type="submit">Send message</button>
+            <span id="msg" role="status"></span>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and built by Pradeep Saini.</p>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
